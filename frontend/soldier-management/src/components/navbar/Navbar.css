@@ -1,0 +1,34 @@
+.navbar {
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-bg-border);
+}
+
+.nav-link {
+  color:var(--color-primary);
+}
+
+.nav-link:hover {
+  color:var(--color-text-white);;
+  text-shadow: 0 0 5px var(--color-primary);
+}
+
+.active-page {
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.main-title {
+  font-size: 20px;
+  color:var(--color-primary);
+}
+
+.ds-logo {
+  max-width: 60px;
+}
+
+@media(max-width:768px){
+  .main-title{
+    font-size: 15px;
+    white-space: normal;
+  }
+}

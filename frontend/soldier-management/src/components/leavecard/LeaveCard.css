@@ -1,0 +1,14 @@
+
+select option {
+  background-color: var(--glass-bg-lighter);
+  color: gray;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+.card select option.leave_type{
+  color: var(--color-primary);
+  font-weight: bold;
+
+}

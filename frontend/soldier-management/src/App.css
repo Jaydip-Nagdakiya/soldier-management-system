@@ -1,0 +1,85 @@
+.btn-army {
+  background-color: var(--glass-bg-light) ;
+  border: 2px solid transparent ;
+  color: var(--color-text-white);
+  backdrop-filter: blur(5px);
+}
+
+.btn-army:hover {
+  outline:none;
+  border: 2px solid var(--color-primary);
+  background: var(--color-primary);
+  box-shadow: 0 0 8px var(--color-primary);
+  transition: all 0.5s ease-in-out;
+  color: var(--color-dark-accent);
+}
+
+.aqua {
+  color: var(--color-primary);
+}
+
+.card {
+  background-color: var(--glass-bg-light);
+  backdrop-filter: blur(10px);
+  color: var(--color-text-white);
+  border: 2px solid var(--glass-bg-border);
+  border-radius: 15px;
+  transition: all 0.5s ease-in-out;
+}
+.hover-card:hover {
+  transform: scale(1.04);
+  border: 2px solid var(--color-primary);
+  box-shadow: 0 0 10px var(--color-primary);
+}
+.card-body{
+    display: flex;
+  flex-direction: column;
+}
+
+.input-field {
+  background: var(--glass-bg-light);
+  border: 1px solid var(--glass-bg-border);
+  color: var(--color-text-white);
+  backdrop-filter: blur(5px);
+}
+
+.input-field:active {
+  background: var(--glass-bg-lighter);
+  border: 1px solid var(--glass-bg-border);
+  color: var(--color-text-white);
+  backdrop-filter: blur(5px);
+}
+.input-field:focus {
+  outline: none;
+  color: var(--color-text-white);
+  border: 1px solid var(--color-primary) !important;
+  background: var(--glass-bg-lighter);
+  box-shadow: 0 0 10px var(--color-primary);
+  transition: all 0.5s ease-in-out;
+}
+
+.input-field::placeholder {
+  color: var(--color-text-muted);
+}
+.error-text {
+  color: red;
+  font-size: 0.875rem;
+}
+.card-title {
+  color: var(--color-primary);
+}
+
+@media (max-width: 575px) {
+  .card-title {
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .card-title {
+    font-size: 1.3rem;
+  }
+  .input-field {
+    font-size: 0.95rem;
+  }
+} 

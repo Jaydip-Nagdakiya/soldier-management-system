@@ -1,0 +1,4 @@
+#bannerCarousel {
+  box-shadow: 0 0 7px var(--color-primary);
+  border: 1px solid var(--color-primary);
+}

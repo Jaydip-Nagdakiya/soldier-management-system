@@ -1,0 +1,44 @@
+ 
+
+.profile-card.glass-effect {
+  background:var(--glass-bg-light);
+  border: 1px solid var(--glass-bg-border);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  color: var(--color-text-white);
+}
+
+/* Profile Image Styling */
+.profile-img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border: 2px solid #000000;
+  transition: transform 0.3s ease;
+}
+
+/* Table Styling */
+.table th {
+  color:var(--color-primary);
+  font-weight: bold;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.table td {
+  color: var(--color-text-white);
+  background-color: var(--glass-bg-lighter);
+}
+
+.table tr:hover td {
+  background-color: var(--color-primary-glow);
+}
+
+/* Responsive Fix */
+@media screen and (max-width: 768px) {
+  .profile-img {
+    width: 150px;
+    height: 200px;
+  }
+}
+

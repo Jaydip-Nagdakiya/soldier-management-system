@@ -1,0 +1,30 @@
+.layout {
+  min-height: 100vh;
+  background-image: url("../../assets/images/banner1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+.main-content {
+  flex: 1;
+  margin-top: 100px;
+}
+
+/* @media(max-width:283px){
+  .main-content{
+    margin-top: 140px;
+  }
+}
+@media(max-width:226px){
+  .main-content{
+    margin-top: 160px;
+  }
+}
+@media(max-width:168px){
+  .main-content{
+    margin-top: 180px;
+  }
+} */
